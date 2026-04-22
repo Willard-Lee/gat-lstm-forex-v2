@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+ 
+# Streamlit
+.streamlit/secrets.toml
+ 
+# Runtime-generated artifacts
+artifacts/gnn.pth
+artifacts/lstm.pth
+artifacts/scaler.pkl
+artifacts/metadata.json
+artifacts/signal_log.csv
+ 
+# User-provided data — not committed (contains broker-exported OHLCV)
+data/*.csv
+!data/.gitkeep
+!data/README.md
+ 
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+ 
+# Data caches
+*.cache
+ 

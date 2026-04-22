@@ -1,0 +1,20 @@
+{
+  "feature_nodes": [
+    "rsi_14", "macd", "macd_signal", "macd_hist", "ema_20",
+    "bb_width", "atr_14", "log_return", "rolling_vol_14", "momentum_5",
+    "rsi_momentum", "macd_momentum", "price_ema_dist",
+    "stoch_k", "stoch_d", "roc_10", "cci_20", "ema_slope_20", "gk_vol"
+  ],
+  "seq_len": 20,
+  "graph_window": 60,
+  "graph_topk": 4,
+  "graph_min_abs": 0.15,
+  "horizon_days": 5,
+  "dropout": 0.3,
+  "n_nodes": 19,
+  "model_version": "v3-dynamic",
+  "train_end_date": "2021-07-01",
+  "trained_on": "EURUSD_daily.csv (MT5)",
+  "pytorch_version": "2.1.0",
+  "sklearn_version": "1.3.2"
+}

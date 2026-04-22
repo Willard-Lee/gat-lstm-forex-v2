@@ -1,0 +1,20 @@
+# Core ML stack — pinned to the training-time versions.
+# Scikit-learn in particular is pinned because a MinMaxScaler pickled with
+# one minor version can fail to unpickle across minor versions.
+torch==2.11.0
+scikit-learn==1.3.2
+numpy>=1.24,<2.0
+pandas>=2.0,<3.0
+scipy>=1.11
+
+# Feature engineering — the `ta` library is used by engineer_features;
+# version drift can subtly change indicator output.
+ta==0.11.0
+
+# Training progress bar (used by train.py)
+tqdm>=4.65
+
+# UI
+streamlit>=1.36
+plotly>=5.20
+matplotlib>=3.8       # only used to warm the font cache at startup
