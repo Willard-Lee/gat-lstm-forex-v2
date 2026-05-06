@@ -12,7 +12,7 @@
   "horizon_days": 5,
   "dropout": 0.3,
   "n_nodes": 19,
-  "model_version": "v3-dynamic",
+  "model_version": "v3-dynamic",python3.11 -m venv .venv
   "train_end_date": "2021-07-01",
   "trained_on": "EURUSD_daily.csv (MT5)",
   "pytorch_version": "2.1.0",
